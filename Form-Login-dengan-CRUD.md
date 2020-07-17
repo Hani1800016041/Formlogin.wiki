@@ -6,3 +6,21 @@ dengan memuat :
 seperti pada gambar di attachment 
 3. Gabungkan dengan form login yang telah anda kerjakan kemarin, setelah login berhasil, akan membuka halaman tampilan daftar user.
 
+![gambar](https://user-images.githubusercontent.com/62321785/87786994-1ce14980-c865-11ea-9c3f-0c6e9c39b31f.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787145-5ca83100-c865-11ea-827c-8e6c5ee1b2d0.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787162-65006c00-c865-11ea-9fca-2df0746dc15a.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787270-8cefcf80-c865-11ea-9814-edfee4960db5.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787299-98db9180-c865-11ea-9835-8379d74245c7.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787331-a7c24400-c865-11ea-98f6-47e225d7148e.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787356-af81e880-c865-11ea-8ffa-fa605f0f21c1.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787374-b872ba00-c865-11ea-8c6f-07877b5e517a.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787393-c45e7c00-c865-11ea-8654-6342192db234.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787415-cc1e2080-c865-11ea-8bfd-60b37e85fdfa.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787842-82820580-c866-11ea-94a5-8db9666740b2.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787880-93cb1200-c866-11ea-8e40-1918b276d841.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787971-b9f0b200-c866-11ea-8933-ee0b6ac93c41.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87787994-c117c000-c866-11ea-95cd-1ec30648d973.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87788042-da207100-c866-11ea-9adb-a0c61748fbd5.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87788048-dd1b6180-c866-11ea-9d7b-e8f438a76499.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87788069-e99fba00-c866-11ea-98e1-e96e52f99e31.png)
+![gambar](https://user-images.githubusercontent.com/62321785/87788081-f2908b80-c866-11ea-8eaf-47d32be0667d.png)

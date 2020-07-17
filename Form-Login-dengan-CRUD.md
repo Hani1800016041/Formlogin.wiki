@@ -1,4 +1,4 @@
-## membuat CRUD menggunakan Codeigniter 4 
+## Membuat CRUD menggunakan Codeigniter 4 
 
 dengan memuat : 
 1. Tambahkan link 'Tambah'  untuk menampilkan form Add Data
@@ -6,7 +6,13 @@ dengan memuat :
 seperti pada gambar di attachment 
 3. Gabungkan dengan form login yang telah anda kerjakan kemarin, setelah login berhasil, akan membuka halaman tampilan daftar user.
 
+Langkah-Langkkahnya adalah sebagai berikut: 
+1. Dengan form login yang sudah dibuat minggulalu maka hanya menambahkan file Model baru, file Controller baru, dan file View baru.
+pada model kita membuat user_model.php dengan isian program sebagai berikut:
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87786994-1ce14980-c865-11ea-9c3f-0c6e9c39b31f.png)
+
+2. Selanjutnya 
 ![gambar](https://user-images.githubusercontent.com/62321785/87787145-5ca83100-c865-11ea-827c-8e6c5ee1b2d0.png)
 ![gambar](https://user-images.githubusercontent.com/62321785/87787162-65006c00-c865-11ea-9fca-2df0746dc15a.png)
 ![gambar](https://user-images.githubusercontent.com/62321785/87787270-8cefcf80-c865-11ea-9814-edfee4960db5.png)

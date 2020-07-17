@@ -46,7 +46,7 @@ pada model kita membuat user_model.php dengan isian program sebagai berikut:
 
 ![gambar](https://user-images.githubusercontent.com/62321785/87787994-c117c000-c866-11ea-95cd-1ec30648d973.png)
 
-9. Kemudian edit data tersebut
+9. Kemudian untuk melakukan edit 
 
 ![gambar](https://user-images.githubusercontent.com/62321785/87788042-da207100-c866-11ea-9adb-a0c61748fbd5.png)
 

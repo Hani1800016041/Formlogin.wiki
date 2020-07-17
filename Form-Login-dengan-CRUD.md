@@ -29,11 +29,35 @@ pada model kita membuat user_model.php dengan isian program sebagai berikut:
 
 4. Pada bagian folder views login.php lalu ketikkan kodingan supaya pada saat login lalu bisa masuk ke dalam tampilan CRUD.
 
+![crud](https://user-images.githubusercontent.com/62321785/87806282-d1d52f80-c880-11ea-93b9-b94330b94d97.png)
+
+5. Setelah itu masuk kedalam Form login  atau melakukan register
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87787842-82820580-c866-11ea-94a5-8db9666740b2.png)
+
+6. Dan data akan muncul
 ![gambar](https://user-images.githubusercontent.com/62321785/87787880-93cb1200-c866-11ea-8e40-1918b276d841.png)
+
+7. Setelah itu melakukan tambah data atau user 
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87787971-b9f0b200-c866-11ea-8933-ee0b6ac93c41.png)
+
+8. Dan hasilnya sebagai berikut:
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87787994-c117c000-c866-11ea-95cd-1ec30648d973.png)
+
+9. Kemudian edit data tersebut
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87788042-da207100-c866-11ea-9adb-a0c61748fbd5.png)
+
+10. Dan hasilnya seperti berikut:
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87788048-dd1b6180-c866-11ea-9d7b-e8f438a76499.png)
+
+11. Kemudian ketika link Delete di klik, akan muncul peringatan (alert) "Apakah anda yakin untuk menghapus data?" 
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87788069-e99fba00-c866-11ea-98e1-e96e52f99e31.png)
+
+12. Dan hasilnya seperti berikut ketika salah satu data dihapus
+
 ![gambar](https://user-images.githubusercontent.com/62321785/87788081-f2908b80-c866-11ea-8eaf-47d32be0667d.png)
